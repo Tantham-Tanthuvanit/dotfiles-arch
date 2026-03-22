@@ -1,0 +1,35 @@
+{
+    "vim.cursorStylePerMode.insert": "block",
+    "vim.cursorStylePerMode.normal": "block-outline",
+
+    "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.fontSize": 16,
+    "editor.fontWeight": "bold",
+    "editor.cursorBlinking": "solid",
+    "workbench.sideBar.location": "right",
+    "editor.lineNumbers": "relative",
+    "editor.minimap.enabled": false,
+
+    "workbench.activityBar.location": "hidden",
+    "workbench.editor.tabActionCloseVisibility": false,
+    "workbench.editor.tabActionLocation": "right",
+    "workbench.editor.pinnedTabSizing": "compact",
+    "workbench.editor.showTabs": "single",
+    "breadcrumbs.enabled": false,
+
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.scrollbar.vertical": "hidden",
+    "workbench.statusBar.visible": false,
+
+    "window.title": "VSCode",
+    "window.commandCenter": false,
+    "window.titleBarStyle": "native",
+    "window.menuBarVisibility": "hidden",
+    "workbench.layoutControl.enabled": false,
+    "workbench.iconTheme": "icons",
+    "breadcrumbs.filePath": "off",
+    "editor.stickyScroll.enabled": false,
+    "workbench.colorTheme": "Gruvbox Dark Hard",
+    "editor.inlineSuggest.fontFamily": "Jetbrains"
+    
+}

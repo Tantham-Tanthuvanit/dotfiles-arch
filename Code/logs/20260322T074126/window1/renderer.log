@@ -1,0 +1,45 @@
+2026-03-22 07:41:27.751 [info] Started local extension host with pid 1188.
+2026-03-22 07:41:29.606 [error] [Extension Host] (node:1188) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-03-22 07:41:29.727 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-22 07:41:30.014 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-22 07:41:30.399 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.401 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc-icons from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.405 [error] Error while getting the latest version for the extension enkia.tokyo-night from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.407 [error] Error while getting the latest version for the extension github.github-vscode-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.409 [error] Error while getting the latest version for the extension guyutongxue.devcpp-theme from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.411 [error] Error while getting the latest version for the extension jdinhlife.gruvbox from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.412 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.413 [error] Error while getting the latest version for the extension ms-vscode.cpp-devtools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.416 [error] Error while getting the latest version for the extension ms-vscode.cpptools from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.418 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.419 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.420 [error] Error while getting the latest version for the extension tal7aouy.icons from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.422 [error] Error while getting the latest version for the extension vscodevim.vim from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-03-22 07:41:30.431 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc. TypeError: Failed to fetch
+2026-03-22 07:41:30.448 [error] Error while getting the latest version for the extension catppuccin.catppuccin-vsc-icons. TypeError: Failed to fetch
+2026-03-22 07:41:30.450 [error] Error while getting the latest version for the extension github.github-vscode-theme. TypeError: Failed to fetch
+2026-03-22 07:41:30.451 [error] Error while getting the latest version for the extension enkia.tokyo-night. TypeError: Failed to fetch
+2026-03-22 07:41:30.452 [error] Error while getting the latest version for the extension jdinhlife.gruvbox. TypeError: Failed to fetch
+2026-03-22 07:41:30.453 [error] Error while getting the latest version for the extension guyutongxue.devcpp-theme. TypeError: Failed to fetch
+2026-03-22 07:41:30.454 [error] Error while getting the latest version for the extension ms-vscode.cmake-tools. TypeError: Failed to fetch
+2026-03-22 07:41:30.455 [error] Error while getting the latest version for the extension ms-vscode.cpp-devtools. TypeError: Failed to fetch
+2026-03-22 07:41:30.456 [error] Error while getting the latest version for the extension ms-vscode.cpptools. TypeError: Failed to fetch
+2026-03-22 07:41:30.457 [error] Error while getting the latest version for the extension ms-vscode.cpptools-extension-pack. TypeError: Failed to fetch
+2026-03-22 07:41:30.458 [error] Error while getting the latest version for the extension ms-vscode.cpptools-themes. TypeError: Failed to fetch
+2026-03-22 07:41:30.459 [error] Error while getting the latest version for the extension tal7aouy.icons. TypeError: Failed to fetch
+2026-03-22 07:41:30.460 [error] Error while getting the latest version for the extension vscodevim.vim. TypeError: Failed to fetch
+2026-03-22 07:41:30.795 [error] TypeError: Failed to fetch
+    at xTo (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4957:49483)
+    at vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4957:50779
+    at Cct.logAndRequest (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10047)
+    at Cct.request (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4957:50759)
+    at P2e.doFetchAlerts (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:5330:6813)
+    at P2e.fetchAlerts (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:5330:6706)
+    at new P2e (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:5330:6537)
+    at a._createInstance (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1839:1997)
+    at a.createInstance (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:1839:1437)
+    at a.safeCreateContribution (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:924:46870)
+    at c (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:924:46471)
+2026-03-22 07:41:30.807 [info] [perf] Render performance baseline is 34ms
+2026-03-22 07:43:44.827 [warning] [backup tracker] suspended, ignoring unregister event file:///home/tan/projects/Competitive-Programming/.vscode/c_cpp_properties.json 

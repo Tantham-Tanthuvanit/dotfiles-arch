@@ -1,0 +1,14 @@
+{
+    "vim.cursorStylePerMode.insert": "block",
+    "vim.cursorStylePerMode.normal": "block-outline",
+
+    "editor.fontFamily": "JetBrainsMono Nerd Font Mono",
+    "editor.cursorBlinking": "solid",
+    "workbench.sideBar.location": "right",
+    "editor.lineNumbers": "relative",
+    "editor.minimap.enabled": false,
+
+    "workbench.activityBar.location": "hidden"
+    "workbench.editor.tabSizing": "fixed"
+
+}

@@ -1,0 +1,12 @@
+2026-03-21 12:50:09.732 [info] Getting Manifest... catppuccin.catppuccin-vsc
+2026-03-21 12:50:10.182 [info] Installing extension: catppuccin.catppuccin-vsc {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/tan/.vscode/extensions/extensions.json","path":"/home/tan/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-21 12:50:11.613 [info] Extension signature verification result for catppuccin.catppuccin-vsc: Success. Internal Code: 0. Executed: true. Duration: 687ms.
+2026-03-21 12:50:11.679 [info] Extracted extension to file:///home/tan/.vscode/extensions/catppuccin.catppuccin-vsc-3.18.1: catppuccin.catppuccin-vsc
+2026-03-21 12:50:11.695 [info] Renamed to /home/tan/.vscode/extensions/catppuccin.catppuccin-vsc-3.18.1
+2026-03-21 12:50:11.745 [info] Extension installed successfully: catppuccin.catppuccin-vsc vscode-userdata:/home/tan/.vscode/extensions/extensions.json
+2026-03-21 12:50:15.699 [info] Getting Manifest... catppuccin.catppuccin-vsc-icons
+2026-03-21 12:50:15.728 [info] Installing extension: catppuccin.catppuccin-vsc-icons {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/tan/.vscode/extensions/extensions.json","path":"/home/tan/.vscode/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.111.0","date":"2026-03-06T23:06:10Z"}}
+2026-03-21 12:50:17.312 [info] Extension signature verification result for catppuccin.catppuccin-vsc-icons: Success. Internal Code: 0. Executed: true. Duration: 758ms.
+2026-03-21 12:50:24.453 [info] Extracted extension to file:///home/tan/.vscode/extensions/catppuccin.catppuccin-vsc-icons-1.26.0: catppuccin.catppuccin-vsc-icons
+2026-03-21 12:50:24.551 [info] Renamed to /home/tan/.vscode/extensions/catppuccin.catppuccin-vsc-icons-1.26.0
+2026-03-21 12:50:24.595 [info] Extension installed successfully: catppuccin.catppuccin-vsc-icons vscode-userdata:/home/tan/.vscode/extensions/extensions.json

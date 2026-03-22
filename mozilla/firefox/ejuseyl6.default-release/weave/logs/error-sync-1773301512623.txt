@@ -1,0 +1,67 @@
+1773252632454	FirefoxAccounts	TRACE	initializing new storage manager
+1773252632454	FirefoxAccounts	TRACE	starting fetch of json user data
+1773252632475	FirefoxAccounts	TRACE	initializing of new storage manager done
+1773252633414	FirefoxAccounts	DEBUG	FxAccountsWebChannel registered: account_updates with origin https://accounts.firefox.com
+1773252823424	Sync.Status	INFO	Resetting Status.
+1773252823424	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1773252823424	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1773252823424	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773252823424	Sync.Status	DEBUG	Status.login: success.login => error.login.reason.no_username
+1773252823424	Sync.Status	DEBUG	Status.service: success.status_ok => service.client_not_configured
+1773252823424	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1773252823424	Sync.Service	INFO	Loading Weave 1.150.0
+1773252823425	Sync.Engine.Clients	DEBUG	Engine constructed
+1773252823425	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1773252823489	Sync.Engine.Addons	DEBUG	Engine constructed
+1773252823570	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1773252823575	Sync.AddonsReconciler	DEBUG	No data seen in loaded file: addonsreconciler
+1773252823577	Sync.Engine.Passwords	DEBUG	Engine constructed
+1773252823618	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1773252823620	Sync.Engine.Prefs	DEBUG	Engine constructed
+1773252823622	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1773252823624	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1773252823624	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1773252823625	Sync.Engine.Forms	DEBUG	Engine constructed
+1773252823626	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1773252823627	Sync.Engine.History	DEBUG	Engine constructed
+1773252823628	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1773252823630	Sync.Engine.Tabs	DEBUG	Engine constructed
+1773252823631	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1773252823640	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1773252823641	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1773252823642	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1773252823643	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1773252823644	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1773252823648	Sync.Engine.Tabs	DEBUG	webext storage db: opening database
+1773252823649	Sync.Engine.Tabs	DEBUG	webext storage db: checking if initialization is necessary
+1773252823650	Sync.Engine.Tabs	DEBUG	webext storage db: preparing
+1773252823650	Sync.Engine.Tabs	DEBUG	webext storage db: finishing writable database open
+1773252823656	Sync.Engine.Tabs	DEBUG	webext storage db: database open successful
+1773252823656	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1773252823657	Sync.Service	INFO	Mozilla/5.0 (X11; Linux x86_64; rv:148.0) Gecko/20100101 Firefox/148.0
+1773252823657	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1773252823657	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1773252823657	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1773301505686	Sync.SyncScheduler	DEBUG	Network link status changed to "down". Offline?: false
+1773301505686	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773301505687	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773301505692	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1773301505702	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1773301511365	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1773301512617	Sync.SyncScheduler	DEBUG	Network link status changed to "up". Offline?: false
+1773301512617	Sync.SyncScheduler	DEBUG	Network link looks up. Syncing.
+1773301512619	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773301512620	Sync.SyncScheduler	DEBUG	Network link status changed to "changed". Offline?: false
+1773301512621	Sync.Service	DEBUG	User-Agent: Firefox/148.0 (Linux x86_64) FxSync/1.150.0.20260223201419.desktop
+1773301512621	Sync.Service	INFO	Starting sync at 2026-03-12 07:45:12 in browser session dyhy8K9jPEBQ
+1773301512621	Sync.Service	DEBUG	In sync: should login.
+1773301512621	Sync.Service	INFO	User logged in successfully - verifying login.
+1773301512622	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState has no FxA user
+1773301512622	Sync.Status	DEBUG	Status.login: error.login.reason.no_username => error.login.reason.no_username
+1773301512622	Sync.Status	DEBUG	Status.service: service.client_not_configured => service.client_not_configured
+1773301512622	Sync.Service	DEBUG	Fetching unlocked auth state returned error.login.reason.no_username
+1773301512622	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1773301512622	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773301512622	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1773301512622	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.no_username(resource://services-sync/service.sys.mjs:1061:15) JS Stack trace: onNotify@service.sys.mjs:1061:15
+1773301512623	Sync.Service	DEBUG	Not syncing: login returned false.

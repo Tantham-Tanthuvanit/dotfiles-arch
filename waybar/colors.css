@@ -1,0 +1,35 @@
+/* === Base Surfaces === */
+@define-color background #101418;
+@define-color surface #101418;
+@define-color surface_variant #42474e;
+@define-color surface_container #1d2024;
+@define-color surface_container_high #272a2f;
+@define-color surface_container_low #191c20;
+
+/* === Text === */
+@define-color text #e1e2e8;
+@define-color text_muted #c3c7cf;
+@define-color on_background #e1e2e8;
+
+/* === Primary Accent === */
+@define-color primary #a0cafd;
+@define-color on_primary #003258;
+@define-color primary_container #194975;
+
+/* === Secondary Accent === */
+@define-color secondary #bbc7db;
+@define-color on_secondary #253140;
+@define-color secondary_container #3b4858;
+
+/* === Tertiary Accent === */
+@define-color tertiary #d6bee4;
+@define-color on_tertiary #3b2948;
+
+/* === Status === */
+@define-color error #ffb4ab;
+@define-color on_error #690005;
+
+/* === Outline / Borders === */
+@define-color outline #8d9199;
+@define-color outline_variant #42474e;
+

@@ -1,0 +1,38 @@
+2026-03-18 05:54:22.422 [info] [main] Log level: Info
+2026-03-18 05:54:22.422 [info] [main] Validating found git in: "git"
+2026-03-18 05:54:22.422 [info] [main] Using git "2.53.0" from "git"
+2026-03-18 05:54:22.422 [info] [Model][doInitialScan] Initial repository scan started
+2026-03-18 05:54:22.422 [info] > git rev-parse --show-toplevel [16ms]
+2026-03-18 05:54:22.422 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [11ms]
+2026-03-18 05:54:22.422 [info] [Model][openRepository] Opened repository (path): /home/tan/projects/Competitive-Programming
+2026-03-18 05:54:22.422 [info] [Model][openRepository] Opened repository (real path): /home/tan/projects/Competitive-Programming
+2026-03-18 05:54:22.422 [info] [Model][openRepository] Opened repository (kind): repository
+2026-03-18 05:54:22.422 [info] > git config --get commit.template [11ms]
+2026-03-18 05:54:22.422 [info] > git rev-parse --show-toplevel [7ms]
+2026-03-18 05:54:22.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [9ms]
+2026-03-18 05:54:22.422 [info] > git rev-parse --show-toplevel [2ms]
+2026-03-18 05:54:22.422 [info] > git status -z -uall [29ms]
+2026-03-18 05:54:22.422 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [22ms]
+2026-03-18 05:54:22.422 [info] > git rev-parse --show-toplevel [74ms]
+2026-03-18 05:54:22.422 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [305ms]
+2026-03-18 05:54:22.432 [info] > git config --get --local branch.main.vscode-merge-base [178ms]
+2026-03-18 05:54:22.437 [info] > git rev-parse --show-toplevel [256ms]
+2026-03-18 05:54:22.508 [info] > git check-ignore -v -z --stdin [66ms]
+2026-03-18 05:54:22.510 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [74ms]
+2026-03-18 05:54:22.516 [info] > git config --get commit.template [87ms]
+2026-03-18 05:54:22.651 [info] > git merge-base refs/heads/main refs/remotes/origin/main [135ms]
+2026-03-18 05:54:22.656 [info] > git rev-parse --show-toplevel [149ms]
+2026-03-18 05:54:22.697 [info] > git diff --raw --numstat --diff-filter=ADMR -z --find-renames=50% b8d50816ef0dacdeeb88728ab3f90bf6e47e93cf...refs/remotes/origin/main -- [41ms]
+2026-03-18 05:54:22.723 [info] > git rev-parse --show-toplevel [31ms]
+2026-03-18 05:54:22.725 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-03-18 05:54:22.725 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [40ms]
+2026-03-18 05:54:22.829 [info] > git status -z -uall [18ms]
+2026-03-18 05:54:22.836 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [20ms]
+2026-03-18 05:54:27.617 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-18 05:54:27.644 [info] > git show --textconv :POSN-CAMP2/day2/notes/LinkedLists.md [9ms]
+2026-03-18 05:54:27.645 [info] > git ls-files --stage -- POSN-CAMP2/day2/notes/LinkedLists.md [2ms]
+2026-03-18 05:54:27.654 [info] > git cat-file -s c48b8c253dbc06811b90ba81294918cd908d7b20 [3ms]
+2026-03-18 05:54:31.743 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-18 05:54:32.673 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-18 05:54:33.338 [info] > git check-ignore -v -z --stdin [2ms]
+2026-03-18 05:54:34.077 [info] > git check-ignore -v -z --stdin [2ms]

@@ -1,0 +1,7 @@
+2026-03-19 05:22:49.157 [info] Started local extension host with pid 28329.
+2026-03-19 05:22:49.467 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-19 05:22:50.416 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-19 05:22:51.976 [info] [perf] Render performance baseline is 38ms
+2026-03-19 05:22:52.045 [info] Auto updating outdated extensions. ms-vscode.cpp-devtools
+2026-03-19 05:23:01.638 [error] [Extension Host] (node:28329) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)

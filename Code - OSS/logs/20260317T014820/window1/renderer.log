@@ -1,0 +1,6 @@
+2026-03-17 01:48:22.877 [info] Started local extension host with pid 49396.
+2026-03-17 01:48:25.072 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: Error: Unable to write file '/home/tan/.config/waybar/style.css' (Error: File Modified Since) file:///home/tan/.config/waybar/style.css
+2026-03-17 01:48:25.266 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: Error: Unable to write file '/home/tan/.config/waybar/style.css' (Error: File Modified Since) file:///home/tan/.config/waybar/style.css
+2026-03-17 01:48:25.435 [error] [text file model] handleSaveError(0) - exit - resulted in a save error: Error: Unable to write file '/home/tan/.config/waybar/style.css' (Error: File Modified Since) file:///home/tan/.config/waybar/style.css
+2026-03-17 01:48:26.444 [info] [perf] Render performance baseline is 43ms
+2026-03-17 01:48:26.867 [info] Auto updating outdated extensions. ecmel.vscode-html-css

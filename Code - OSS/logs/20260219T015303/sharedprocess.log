@@ -1,0 +1,6 @@
+2026-02-19 01:53:23.243 [info] Getting Manifest... ecmel.vscode-html-css
+2026-02-19 01:53:24.264 [info] Installing extension: ecmel.vscode-html-css {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/tan/.vscode-oss/extensions/extensions.json","path":"/home/tan/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isApplicationScoped":false,"productVersion":{"version":"1.109.4","date":"2026-02-16T20:07:16.091Z"}}
+2026-02-19 01:53:27.699 [info] Extension signature verification result for ecmel.vscode-html-css: Success. Executed: true. Duration: 1771ms.
+2026-02-19 01:53:27.742 [info] Extracted extension to file:///home/tan/.vscode-oss/extensions/ecmel.vscode-html-css-2.0.13-universal: ecmel.vscode-html-css
+2026-02-19 01:53:27.756 [info] Renamed to /home/tan/.vscode-oss/extensions/ecmel.vscode-html-css-2.0.13-universal
+2026-02-19 01:53:27.787 [info] Extension installed successfully: ecmel.vscode-html-css vscode-userdata:/home/tan/.vscode-oss/extensions/extensions.json

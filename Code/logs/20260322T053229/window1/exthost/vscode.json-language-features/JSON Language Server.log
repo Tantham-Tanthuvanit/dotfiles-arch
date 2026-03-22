@@ -1,0 +1,30 @@
+2026-03-22 05:32:33.788 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 05:32:34.004 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-03-22 05:32:34.005 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2026-03-22 05:32:34.017 [info] read schema from vscode: vscode://schemas/launch
+2026-03-22 05:32:34.027 [info] read schema from vscode: vscode://schemas/token-styling
+2026-03-22 05:32:34.028 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-03-22 05:32:34.028 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-22 05:32:34.467 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:32:34.541 [info] cancelled
+2026-03-22 05:32:35.029 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:32:35.200 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:32:35.958 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:32:37.978 [info] schema change detected vscode://schemas/launch
+2026-03-22 05:46:04.668 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 05:46:04.927 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-03-22 05:46:04.928 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2026-03-22 05:46:04.943 [info] read schema from vscode: vscode://schemas/launch
+2026-03-22 05:46:04.947 [info] read schema from vscode: vscode://schemas/token-styling
+2026-03-22 05:46:04.947 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-03-22 05:46:04.948 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-22 05:46:05.772 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:46:05.775 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 05:47:04.654 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 05:47:04.656 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 07:38:38.781 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 07:38:38.784 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 07:38:41.251 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 07:38:41.254 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-22 07:38:56.204 [info] schema change detected vscode://schemas/settings/user
+2026-03-22 07:38:56.206 [info] read schema from vscode: vscode://schemas/settings/user

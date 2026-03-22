@@ -1,0 +1,14 @@
+2026-03-20 01:34:21.817 [warning] [LM] Failed to request chat control data Offline
+2026-03-20 01:34:21.919 [info] Started local extension host with pid 47146.
+2026-03-20 01:34:23.602 [error] [Extension Host] (node:47146) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `exe --trace-deprecation ...` to show where the warning was created)
+2026-03-20 01:34:23.805 [info] MCP Registry configured: https://api.mcp.github.com
+2026-03-20 01:34:24.017 [info] Settings Sync: Account status changed from uninitialized to unavailable
+2026-03-20 01:34:24.674 [error] Offline: Offline
+    at xTo (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:4957:49632)
+    at async Cct.logAndRequest (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:935:10041)
+    at async P2e.doFetchAlerts (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:5330:6787)
+    at async P2e.fetchAlerts (vscode-file://vscode-app/opt/visual-studio-code/resources/app/out/vs/workbench/workbench.desktop.main.js:5330:6695)
+2026-03-20 01:34:24.889 [info] [perf] Render performance baseline is 45ms
+2026-03-20 01:34:31.631 [warning] SettingsEditor2: Settings not included in settingsLayout.ts: extensions.requestTimeout, github.copilot.chat.agent.terminal.allowList, github.copilot.chat.agent.terminal.denyList, terminal.integrated.developer.devMode, terminal.integrated.developer.ptyHost.latency, terminal.integrated.developer.ptyHost.startupDelay, terminal.integrated.enableKittyKeyboardProtocol, terminal.integrated.enableWin32InputMode, chat.autopilot.enabled, chat.autoReply, chat.contextUsage.enabled, chat.customizationsMenu.enabled, chat.experimentalSessionsWindowOverride, chat.exploreAgent.defaultModel, chat.growthNotification.enabled, chat.pluginLocations, chat.plugins.enabled, chat.plugins.marketplaces, chat.statusWidget.anonymous, chat.upvoteAnimation, chat.useClaudeHooks, chat.useCustomAgentHooks, accessibility.signals.chatResponseReceived, accessibility.signals.chatUserActionRequired
+2026-03-20 01:39:21.824 [warning] [LM] Failed to request chat control data Offline

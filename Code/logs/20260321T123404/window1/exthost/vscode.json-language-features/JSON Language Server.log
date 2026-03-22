@@ -1,0 +1,270 @@
+2026-03-21 12:34:38.735 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:34:38.957 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-03-21 12:34:38.958 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2026-03-21 12:34:38.970 [info] read schema from vscode: vscode://schemas/launch
+2026-03-21 12:34:38.973 [info] read schema from vscode: vscode://schemas/token-styling
+2026-03-21 12:34:38.973 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-03-21 12:34:38.974 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:34:39.823 [info] schema change detected vscode://schemas/settings/user
+2026-03-21 12:34:39.827 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:05.770 [info] schema change detected vscode://schemas/settings/user
+2026-03-21 12:45:05.779 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:51.040 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:51.043 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:51.210 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:52.206 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:52.209 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:52.342 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:52.854 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:52.857 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:52.983 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:53.419 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:53.422 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:53.564 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:54.392 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:54.395 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:54.555 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:55.117 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:55.120 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:55.246 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:55.599 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:55.601 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:55.719 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:56.087 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:56.090 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:56.228 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:56.626 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:56.629 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:56.776 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:57.149 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:57.152 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:57.313 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:57.733 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:57.736 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:57.869 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:58.628 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:58.630 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:58.778 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:59.177 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:59.182 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:59.327 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:45:59.583 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:45:59.586 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:45:59.701 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:00.045 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:00.048 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:00.185 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:02.150 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:02.152 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:02.299 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:02.848 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:02.851 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:03.009 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:05.204 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:05.207 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:05.339 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:05.819 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:05.822 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:05.961 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:06.297 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:06.300 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:06.485 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:07.048 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:07.051 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:07.195 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:07.528 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:07.531 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:07.650 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:08.168 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:08.171 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:08.296 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:08.453 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:08.455 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:08.580 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:09.135 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:09.138 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:09.287 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:10.092 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:10.095 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:10.217 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:12.017 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:12.019 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:12.144 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:12.880 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:12.884 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:13.005 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:13.601 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:13.604 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:13.741 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:14.234 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:14.237 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:14.426 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:15.195 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:15.199 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:15.341 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:15.862 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:15.865 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:16.017 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:16.558 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:16.561 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:16.698 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:17.120 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:17.123 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:17.287 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:17.394 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:17.432 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:17.568 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:17.714 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:17.733 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:17.872 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:18.333 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:18.336 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:18.475 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:18.603 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:18.620 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:18.802 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:31.604 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:31.606 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:31.739 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:32.164 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:32.166 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:32.306 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:32.631 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:32.634 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:32.800 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:33.941 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:33.944 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:34.084 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:34.459 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:34.461 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:34.595 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:35.026 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:35.028 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:35.171 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:35.296 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:35.322 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:35.478 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:35.699 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:35.701 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:35.850 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:36.050 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:36.053 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:36.173 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:37.020 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:37.023 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:37.204 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:38.723 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:38.726 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:38.865 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:41.638 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:41.640 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:41.779 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:42.909 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:42.912 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:43.082 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:46.867 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:46.869 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:47.035 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:47.979 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:47.982 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:48.101 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:52.183 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:52.186 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:52.309 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:52.448 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:52.451 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:52.572 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:53.245 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:53.247 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:53.372 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:53.517 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:53.519 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:53.645 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:54.314 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:54.316 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:54.437 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:54.831 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:54.834 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:54.982 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:55.409 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:55.411 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:55.543 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:56.129 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:56.132 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:56.256 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:56.664 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:56.667 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:56.793 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:57.388 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:57.390 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:57.517 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:58.323 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:58.325 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:58.444 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:58.790 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:58.792 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:58.916 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:59.266 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:59.269 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:59.386 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:46:59.846 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:46:59.848 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:46:59.964 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:12.615 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:12.618 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:12.748 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:13.715 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:13.717 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:13.844 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:13.988 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:13.991 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:14.110 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:14.258 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:14.260 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:14.397 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:14.882 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:14.886 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:15.056 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:15.570 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:15.573 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:15.711 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:17.067 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:17.069 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:17.203 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:19.110 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:19.112 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:19.299 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:19.947 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:19.950 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:20.087 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:41.953 [info] schema change detected vscode://schemas/settings/user
+2026-03-21 12:48:41.956 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:42.069 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-03-21 12:48:42.069 [info] read schema from vscode: vscode://schemas/ignoredSettings
+2026-03-21 12:48:42.075 [info] read schema from vscode: vscode://schemas/launch
+2026-03-21 12:48:42.076 [info] read schema from vscode: vscode://schemas/token-styling
+2026-03-21 12:48:42.077 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-03-21 12:48:42.077 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:42.261 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:48:42.352 [info] cancelled
+2026-03-21 12:48:42.357 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:48:42.478 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:48:42.605 [info] cancelled
+2026-03-21 12:49:23.341 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:23.348 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:23.535 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:49:24.070 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:24.075 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:24.259 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:49:24.550 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:24.553 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:24.713 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:49:25.322 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:25.324 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:25.481 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:49:26.235 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:26.238 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:26.426 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-03-21 12:49:26.715 [info] schema change detected vscode://schemas/workbench-colors
+2026-03-21 12:49:26.717 [info] read schema from vscode: vscode://schemas/settings/user
+2026-03-21 12:49:26.869 [info] read schema from vscode: vscode://schemas/workbench-colors

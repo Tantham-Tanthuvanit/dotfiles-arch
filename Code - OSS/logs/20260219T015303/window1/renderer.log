@@ -1,0 +1,4 @@
+2026-02-19 01:53:05.116 [info] Started local extension host with pid 5493.
+2026-02-19 01:53:05.149 [info] Started initializing default profile extensions in extensions installation folder. file:///home/tan/.vscode-oss/extensions
+2026-02-19 01:53:05.336 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/tan/.vscode-oss/extensions
+2026-02-19 01:53:08.393 [info] [perf] Render performance baseline is 44ms

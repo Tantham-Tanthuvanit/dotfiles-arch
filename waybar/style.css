@@ -1,0 +1,49 @@
+@import "./colors.css";
+
+* {
+	/* `otf-font-awesome` is required to be installed for icons */
+	font-family: "JetBrainsMono Nerd Font";
+	font-size: 12px;
+}
+
+window#waybar {
+	background-color: alpha(@surface_container, 0.8);
+
+	border-radius: 4px;
+
+	border: 1px solid @outline_variant;
+	transition-property: background-color;
+	transition-duration: .5s;
+}
+
+#battery {
+	padding-right: 10px;
+	color: @text_muted;
+}
+
+#network {
+	color: @text_muted;
+}
+
+#workspaces button {
+	padding-left: 3px;
+	padding-right: 3px;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	border-radius: 2px;
+	color: @background;
+	background: alpha(@surface_container_low, 0);
+}
+
+#workspaces button label {
+	font-size: 20px;
+}
+
+#workspaces button.active {
+	color: @text_muted;
+}
+
+#clock {
+	padding-left: 10px;
+	color: @text_muted;
+}
