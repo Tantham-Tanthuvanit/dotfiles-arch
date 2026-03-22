@@ -1,2 +1,6 @@
-Code/
 Code/CachedExtensionVSIXs/
+Code/
+.cache/
+.local/
+*.log
+*.tmp

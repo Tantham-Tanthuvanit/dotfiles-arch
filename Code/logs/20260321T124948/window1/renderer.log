@@ -1,6 +1,0 @@
-2026-03-21 12:49:49.546 [info] Started local extension host with pid 3048.
-2026-03-21 12:49:51.043 [error] [Extension Host] (node:3048) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
-(Use `exe --trace-deprecation ...` to show where the warning was created)
-2026-03-21 12:49:51.685 [info] MCP Registry configured: https://api.mcp.github.com
-2026-03-21 12:49:51.867 [info] Settings Sync: Account status changed from uninitialized to unavailable
-2026-03-21 12:49:53.108 [info] [perf] Render performance baseline is 41ms
